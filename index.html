@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NIFTY 50 Gujarati Calendar</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <header class="top">
+        <div class="header-main">
+            <div class="credits">
+                <div class="founder">Founder: Pinakin Patel</div>
+                <div class="developer">Developer: Venil Patel</div>
+            </div>
+            <div>
+                <span class="eyebrow">HISTORICAL MARKET DATA</span>
+                <h1>NIFTY 50 · Gujarati Calendar</h1>
+                <p>Historical market data based on Amavasya and Purnima</p>
+            </div>
+        </div>
+        <div class="header-links">
+            <a class="stats-link" href="#statistics">Statistics</a>
+        </div>
+    </header>
+
+    <main class="wrap">
+        <section class="intro">
+            <div>
+                <h2>Select Gujarati Month</h2>
+                <p>Click on Amavasya or Purnima to see year-wise NIFTY 50 data with advanced analytics.</p>
+            </div>
+            <div class="count">
+                <strong id="total-records">Loading...</strong>
+                <span>records</span>
+            </div>
+        </section>
+
+        <div class="month-grid" id="month-grid">
+            <!-- Months will be populated by JavaScript -->
+        </div>
+
+        <p class="footnote">When the market is closed, available previous and next trading days are shown separately.</p>
+
+        <!-- Statistics Section -->
+        <section class="statistics-section" id="statistics">
+            <h2>Overall Statistics (Amavasya vs Purnima)</h2>
+            <div class="stats-container">
+                <div class="stats-card">
+                    <h3>Amavasya Stats</h3>
+                    <div id="amavasya-stats">Loading...</div>
+                </div>
+                <div class="stats-card">
+                    <h3>Purnima Stats</h3>
+                    <div id="purnima-stats">Loading...</div>
+                </div>
+            </div>
+            <div class="chart-container">
+                <canvas id="comparison-chart"></canvas>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal for detailed analytics -->
+    <div class="modal" id="analytics-modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="modal-title">Analytics</h2>
+            <div class="modal-body">
+                <!-- Content populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="data/nifty-data.json" type="application/json" id="data-source"></script>
+    <script src="analytics.js"></script>
+</body>
+</html>
